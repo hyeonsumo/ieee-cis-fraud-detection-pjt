@@ -1,0 +1,8 @@
+# data files
+*.csv
+*.zip
+*.parquet
+
+# python
+__pycache__/
+.ipynb_checkpoints/
